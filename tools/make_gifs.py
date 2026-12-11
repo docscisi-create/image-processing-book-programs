@@ -15,7 +15,7 @@ from PIL import Image
 
 W = 960                                  # عرض الصورة المتحركة بالبكسل
 OUT = 'gifs'
-AUTHORS = 'أ.د. جميلة حربي سعود، أ.د. أمل حسين عباس، أ.م. ياسمين مكي محي الدين'
+AUTHORS = 'أ.د. جميلة حربي سعود، أ.م. ياسمين مكي محي الدين'
 FONT = ['DejaVu Sans Mono', 'Noto Sans Arabic', 'Arial', 'DejaVu Sans']
 os.makedirs(OUT, exist_ok=True)
 

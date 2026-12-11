@@ -9,7 +9,6 @@
 | الاسم | Name |
 |---|---|
 | أ.د. جميلة حربي سعود | Prof. Dr. Jamila Harbi Saud |
-| أ.د. أمل حسين عباس | Prof. Dr. Amel Hussein Abbas |
 | أ.م. ياسمين مكي محي الدين | Asst. Prof. Yasmin Makki Mohialden |
 
 قسم علوم الحاسوب، كلية العلوم، الجامعة المستنصرية، بغداد، العراق.
