@@ -15,6 +15,7 @@ from PIL import Image
 
 W = 960                                  # عرض الصورة المتحركة بالبكسل
 OUT = 'gifs'
+AUTHORS = 'أ.د. جميلة حربي سعود، أ.د. أمل حسين عباس، أ.م. ياسمين مكي محي الدين'
 FONT = ['DejaVu Sans Mono', 'Noto Sans Arabic', 'Arial', 'DejaVu Sans']
 os.makedirs(OUT, exist_ok=True)
 
@@ -36,6 +37,8 @@ def title_card(num, title, fname, H):
              fontsize=18, family=['Noto Sans Arabic', 'DejaVu Sans'])
     fig.text(0.5, 0.42, '$ python %s' % fname, color='#555555', ha='center', va='center',
              fontsize=14, family=FONT)
+    fig.text(0.5, 0.22, 'كتاب معالجة الصور الرقمية — تأليف: ' + AUTHORS, color='#444444', ha='center',
+             va='center', fontsize=11, family=['Noto Sans Arabic', 'DejaVu Sans'])
     im = fig_to_img(fig, bbox=None); plt.close(fig)
     return fit_width(im)
 
