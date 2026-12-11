@@ -1,0 +1,6 @@
+opencv-python
+numpy
+matplotlib>=3.11
+pillow
+scikit-image
+PyWavelets
